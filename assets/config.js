@@ -5,7 +5,7 @@
 window.CHUTE = {
   // YouTube. Channel URL powers the Subscribe button on /resources/videos/.
   // Playlist ID is the part after "list=" in a playlist URL (starts with PL).
-  youtubeChannelUrl: "",
+  youtubeChannelUrl: "https://www.youtube.com/@ChuteStack",
   youtubePlaylistId: "",
 
   // Templates. Create a Stripe Payment Link per template and paste it as "stripe".
